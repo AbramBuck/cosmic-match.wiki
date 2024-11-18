@@ -4,3 +4,4 @@ Welcome to the Cosmic-Match wiki!
 
 [Wireframes](https://github.com/AbramBuck/cosmic-match/wiki/Wireframes)
 
+[User Stories](https://github.com/AbramBuck/cosmic-match/wiki/User-Stories)
